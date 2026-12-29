@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+*.json
+!history.example.json
+
+# Virtual environments & Python cache
+podcast_env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated media, scripts & chunk caches
+output_episodes/
+*.mp3
+*.mp4
+*.wav
+*.npy
+*.jpg
+!assets/*.jpg
+gpu_log.txt
