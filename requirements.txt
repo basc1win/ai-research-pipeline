@@ -1,0 +1,10 @@
+google-genai
+google-api-python-client
+google-auth-oauthlib
+diffusers
+torch
+numpy
+soundfile
+Pillow
+pydantic
+orpheus-cpp
